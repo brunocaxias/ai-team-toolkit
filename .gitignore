@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Generated dependencies and outputs
+node_modules/
+dist/
+build/
+coverage/
+graphify-out/
+

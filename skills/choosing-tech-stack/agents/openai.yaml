@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choosing Tech Stack"
+  short_description: "Compare and confirm a practical app stack"
+  default_prompt: "Use $choosing-tech-stack to compare suitable stacks for my app and help me confirm the best fit."

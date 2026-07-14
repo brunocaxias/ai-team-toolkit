@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Docs"
+  short_description: "Generate reusable project planning docs"
+  default_prompt: "Use $project-docs to create the standard planning docs for this new project."
