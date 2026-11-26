@@ -11,7 +11,7 @@ Sources:
 - Local skills were authored directly in this toolkit using `skill-creator` guidance.
 
 Toolkit files:
-- `README.md`: overview and maintenance rules.
+- `README.md`: project scope, manual adoption, routing examples, host compatibility, provenance boundaries, and maintenance rules. Revised against the published asset inventory; no executable dispatcher is present.
 - `skills/README.md`: placeholder and maintenance rule for shared skills.
 - `skills/SUPERPOWERS_LICENSE`: MIT license notice for imported Superpowers source files.
 - `skills/agent-routing/SKILL.md`: local skill for selecting the smallest useful agent team from `AGENT_ROUTING.md`.
@@ -66,8 +66,6 @@ Role mapping:
 Rename history:
 - Renamed from `agent-team-roles` to `ai-team-toolkit` because the folder is intended to hold agents, skills, MCP server notes, routing rules, and other reusable AI team resources.
 
-RTK check:
-- `rtk` is installed at `/home/bruno/.local/bin/rtk`.
-- Verified commands: `rtk --version`, `rtk ls`, `rtk read`, `rtk config`, `rtk verify`.
-- Version observed: `rtk 0.42.4`.
-- `rtk verify` passed its built-in tests, but reported the global RTK hook is not installed.
+Environment note:
+- Historical RTK verification described the author's workstation, not a toolkit dependency or installation guarantee.
+- The published toolkit has no model-aware CLI dispatcher; routing in `AGENT_ROUTING.md` is instruction-based.
