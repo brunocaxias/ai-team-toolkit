@@ -12,6 +12,7 @@ those inputs by engineering responsibility and favors the smallest useful team.
 | Location | Purpose |
 | --- | --- |
 | `00_project-lead`–`13_research` | Fourteen role groups with briefs and selected agent definitions |
+| [`14_economics-finance`](14_economics-finance/README.md) | Brazilian economics and financial markets specialists for business rules |
 | [AGENT_ROUTING.md](AGENT_ROUTING.md) | Task classification and role-selection rules |
 | `skills/` | Planning, stack decisions, debugging, implementation, and review workflows |
 | `commands/` | Command instructions for team selection, code review, and MCP vetting |

@@ -69,3 +69,16 @@ Rename history:
 Environment note:
 - Historical RTK verification described the author's workstation, not a toolkit dependency or installation guarantee.
 - The published toolkit has no model-aware CLI dispatcher; routing in `AGENT_ROUTING.md` is instruction-based.
+
+## Brazilian Economics and Finance
+
+The two agents in `14_economics-finance/agents/` are toolkit-authored adaptations. The review on 2026-12-18 covered public repository documentation and source coverage. No third-party code, dependencies, or hooks were imported. Live accuracy and agent output were not independently benchmarked.
+
+| Local agent | Source and decision |
+| --- | --- |
+| `br-macroeconomist` | [mcp-brasil-macro](https://github.com/schavarski-thais/mcp-brasil-macro) informed the Brazilian source map, including BCB, IBGE and Tesouro. [AI Economist Skill](https://github.com/garroshub/ai-economist-skill) informed the historical availability check. Its documented FRED workflow was not adopted. |
+| `br-financial-markets-analyst` | [Nexus Equity Graph](https://github.com/alexcamargos/nexus-equitygraph), MIT, informed the separation of fundamentals, market observations and risk. Its equity research workflow was adapted to business-rule analysis. [OpenFinData](https://github.com/robertoecf/OpenFinData) informed the source map for BCB, CVM, B3 and Tesouro. |
+
+Primary references for current claims include [BCB Dados Abertos](https://dadosabertos.bcb.gov.br/), [IBGE SIDRA](https://sidra.ibge.gov.br/), [CVM Dados Abertos](https://dados.cvm.gov.br/), [B3](https://www.b3.com.br/) and [Tesouro Transparente](https://www.tesourotransparente.gov.br/). The MCP repositories are source-discovery references and are not required dependencies.
+
+FinRobot was reviewed as an equity-research framework whose documented providers do not establish Brazilian coverage. Agent Portfolio Optimizer was excluded because the public repository could not be inspected. EAGLE's documented macroeconomic scope is UK/global.

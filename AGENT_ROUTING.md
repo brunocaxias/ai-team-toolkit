@@ -20,6 +20,16 @@ Related local skills:
 7. Include `13_research` when current external facts, library/API comparison, standards, or competitive examples are needed.
 8. Add Ponytail where the task risks over-building, duplicate code, unnecessary dependencies, or broad refactors.
 
+## Brazilian Economics and Finance
+
+Route business rules that depend on Brazilian economic or financial interpretation to the relevant specialist in `14_economics-finance`:
+
+- `br-macroeconomist` for inflation, monetary policy, exchange rates, indexation, purchasing power, or macro scenarios.
+- `br-financial-markets-analyst` for Brazilian investment instruments, market conventions, funds, or portfolio metrics.
+- Use both roles when the rule depends on both areas. Simple data retrieval and calculations using an already confirmed rule can use the documented source or formula directly.
+
+Ask the specialist for a dated source, proposed rule, assumptions, and testable examples. Record confirmed decisions in the project specification.
+
 ## Default Team Patterns
 
 ### Small Code Change
